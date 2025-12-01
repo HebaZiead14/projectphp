@@ -1,0 +1,44 @@
+body {
+    background: #f8f9fa;
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    background: #ff4f72 !important;
+}
+
+.navbar-brand, .nav-link {
+    color: #fff !important;
+    font-weight: 600;
+}
+
+footer {
+    background: #ff4f72;
+    color: #fff;
+    padding: 18px 0;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.card {
+    border-radius: 8px;
+    transition: transform 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+.btn-primary {
+    background: #ff4f72;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #e03e5c;
+}

@@ -1,0 +1,23 @@
+[
+    {
+        "id": 2,
+        "name": "Red Rose",
+        "price": 15.99,
+        "description": "A delicate pink rose representing admiration and gratitude.",
+        "image": "p2.jpg"
+    },
+    {
+        "id": 3,
+        "name": "White Rose",
+        "price": 180,
+        "description": "A pure white rose symbolizing innocence and new beginnings.",
+        "image": "p3.jpg"
+    },
+    {
+        "id": 6,
+        "name": "Pink Rose",
+        "price": 500,
+        "description": "A pure white rose symbolizing innocence and new beginnings.",
+        "image": "p6.jpg"
+    }
+]

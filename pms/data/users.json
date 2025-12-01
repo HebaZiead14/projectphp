@@ -1,0 +1,47 @@
+[
+    {
+        "id": 1,
+        "email": "admin@test.com",
+        "password": "123456",
+        "role": "admin",
+        "name": "sally",
+        "phone": "01012345678",
+        "address": "mansoura"
+    },
+    {
+        "id": 2,
+        "email": "user@test.com",
+        "password": "0000",
+        "role": "admin"
+    },
+    {
+        "id": 3,
+        "name": "Summary  about Ai",
+        "email": "student@mansoura.edu",
+        "password": "456123",
+        "is_admin": false
+    },
+    {
+        "id": 4,
+        "name": "Definition of Ai",
+        "email": "admin@rose.com",
+        "password": "123456",
+        "is_admin": false
+    },
+    {
+        "id": 5,
+        "name": "mero",
+        "email": "mwe@gmail.com",
+        "password": "3445677889",
+        "is_admin": false
+    },
+    {
+        "id": 6,
+        "name": "menna",
+        "email": "menna@gmail.com",
+        "password": "789",
+        "is_admin": false,
+        "phone": "01012345678",
+        "address": "mansoura"
+    }
+]
